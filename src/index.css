@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Definimos el tema de nuestro Hospital */
+@theme {
+  /* Colores Corporativos (Azules y Verdes Médicos) */
+  --color-medical-primary: #0284c7;  /* Un azul cielo fuerte */
+  --color-medical-dark: #0f172a;     /* Azul muy oscuro (casi negro) */
+  --color-medical-green: #0d9488;    /* Verde teal (quirófano) */
+  --color-medical-light: #f0f9ff;    /* Fondo muy clarito */
+
+  /* Fuentes (Opcional, usa la del sistema por defecto) */
+  --font-display: "Inter", system-ui, sans-serif;
+}
+
+/* Estilos base */
+body {
+  font-family: var(--font-display);
+  background-color: #f8fafc;
+  color: #334155;
+}
